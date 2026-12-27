@@ -44,9 +44,9 @@ Output: false
 ## Solution
 
 **Language:** C++  
-**Runtime:** 0 ms  
-**Memory:** 8.5 MB  
-**Submitted:** 2026-12-27T12:22:47.110Z  
+**Runtime:** 0 ms (beats 100.00%)  
+**Memory:** 12.6 MB (beats 87.85%)  
+**Submitted:** 2026-12-27T12:22:53.133Z  
 
 ```cpp
 /**
@@ -72,7 +72,8 @@ public:
         if(p->val != q->val)
             return false;
 
-        return isSameTree(p->left, q->left);
+        return isSameTree(p->left, q->left) &&
+               isSameTree(p->right, q->right);
     }
 };
 ```
